@@ -1,0 +1,42 @@
+ Il volume nell'unit… C non ha etichetta.
+ Numero di serie del volume: 8A04-483D
+
+ Directory di C:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_TB01_PROGETTI
+
+06/12/2026  22:26    <DIR>          .
+06/12/2026  22:11    <DIR>          ..
+21/11/2026  21:18               763 .gitignore
+06/12/2026  22:26                 0 a.txt
+06/12/2026  21:36    <DIR>          AA_SALVATAGGI
+07/11/2026  18:13               312 AA__________________________________________________________________________AA.txt
+14/11/2026  23:21            10.426 git_CANCELLA_TUTTI_I_DATI_IN_GITHUB.BAT
+17/11/2026  16:51             1.682 git_COMMIT.BAT
+14/11/2026  23:20             4.915 git_CREATE_GITHUB.BAT
+07/11/2026  17:50             5.432 git_CREA_SALVATAGGIO.BAT
+06/12/2026  22:13            58.377 git_LOG.txt
+14/11/2026  23:20                94 git_OpenGitHub.bat
+17/11/2026  16:51               927 git_OPEN_OVERLEAF.BAT
+29/11/2026  15:02             8.278 git_PULL.BAT
+06/11/2026  17:53               473 git_PUSH.BAT
+17/11/2026  16:51            15.667 git_RICOSTRUISCI_GITHUB.BAT
+29/11/2026  15:02            17.262 git_STATUS+PULL+ADD+COMMIT+PUSH.BAT
+06/11/2026  17:53               280 git_STATUS.BAT
+15/11/2026  20:10    <DIR>          MASTER_PLAN
+06/12/2026  20:46    <DIR>          MDB
+07/11/2026  18:13                23 MSYS_N02________________________________________________________________MSYS.txt
+14/11/2026  23:18                55 Project_MSYS_TB01_PROGETTI.sublime-project
+15/11/2026  20:15            20.104 Project_MSYS_TB01_PROGETTI.sublime-workspace
+14/11/2026  23:23                22 README.md
+14/11/2026  23:20            58.344 README_MSYS_TB01_PROGETTI.md
+06/12/2026  21:36             9.598 ZIP_7ZIP_INCREMENTALE_FILE_LOG.TXT
+26/11/2026  16:50            29.547 ZIP_7ZIP_INCREMENTALE_{CRIPTA+DECODIFICA_INTERNO}.BAT
+07/11/2026  18:13                56 ZIP_7ZIP_________________________________________________________________ZZ.txt
+17/11/2026  16:51             4.282 Zip_N70_CREA_ElencoFile.bat
+07/11/2026  18:13             4.220 Zip_N70_CRIPTA.bat
+07/11/2026  18:13             4.775 Zip_N70_DECODIFICA.bat
+06/12/2026  21:36             1.312 Zip_N70_ElencoFile.txt
+07/11/2026  18:13               167 Zip_N70_ElencoFileESCLUSI.txt
+07/11/2026  18:13                 0 Zip_N70____________________________________________CRIPTA_DECODIFICA.txt
+07/11/2026  18:13                56 ZZ________________________________________________________________________ZZ.txt
+              30 File        257.449 byte
+               5 Directory  467.463.254.016 byte disponibili
